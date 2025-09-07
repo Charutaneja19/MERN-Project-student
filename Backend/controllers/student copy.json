@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Amit Sharma",
+    "class": "10A",
+    "email": "amit.sharma@example.com",
+    "password": "password123"
+  },
+  {
+    "name": "Neha Verma",
+    "class": "10B",
+    "email": "neha.verma@example.com",
+    "password": "securePass@456"
+  },
+  {
+    "name": "Rohit Kumar",
+    "class": "9C",
+    "email": "rohit.kumar@example.com",
+    "password": "rohitPass789"
+  },
+  {
+    "name": "Priya Singh",
+    "class": "11A",
+    "email": "priya.singh@example.com",
+    "password": "priyaSecure#321"
+  },
+  {
+    "name": "Ankit Mehra",
+    "class": "12B",
+    "email": "ankit.mehra@example.com",
+    "password": "ankit@Password987"
+  }
+]
